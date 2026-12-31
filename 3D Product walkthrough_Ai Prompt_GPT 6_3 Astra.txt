@@ -1,0 +1,52 @@
+Analyze the attached image carefully. Identify the main subject, its exact species/model, and its key visible anatomical parts or mechanical components (for example: head/beak/eyes/wings/legs for an animal, or fairing/engine/exhaust/suspension/wheels for a vehicle).
+
+Build a complete, self-contained, single-file HTML/CSS/JavaScript web application using Three.js (loaded via CDN) that displays this subject in an interactive 3D environment with full 360-degree horizontal and vertical (up/down) orbit controls and educational callout labels.
+
+Follow these strict requirements:
+1. Subject Reconstruction & Depth:
+   - Isolate the main subject from the background and reconstruct it as a volumetric 3D centerpiece (combining depth-displaced textured geometry from the attached image with clean symmetrical/procedural 3D volume so it looks cohesive from all 360-degree angles, including top, bottom, and rear views).
+   - Place the subject in a subtle, atmospheric 3D environment with depth parallax particles/lighting that match the mood and colors of the attached photo.
+
+2. Full 360° Camera & Auto-Tour Animation:
+   - Enable smooth OrbitControls allowing full 360-degree horizontal azimuth rotation and full vertical polar tilt (up and down) plus zoom.
+   - Include an "Auto-Tour Mode" toggle (ON by default) where the camera smoothly orbits 360 degrees around the subject while gently tilting up and down, automatically focusing on and highlighting each labeled part one by one. Pausing or dragging the mouse immediately switches to manual exploration.
+
+3. Interactive 3D Part Labels & Info Cards:
+   - Place 6 to 8 glowing 3D pin markers anchored accurately to the subject's key parts (e.g., for this Grey Heron: Dagger-like Yellow Beak, Keen Binocular Eyes, S-Curved Neck, Broad Flight Wings, Primary Feathers, Streamlined Torso, Trailing Stilt Legs).
+   - Render crisp floating HTML callout badges tracked to the 3D coordinates that stay readable from any angle.
+   - Clicking or hovering on a label smoothly glides the camera to that part and opens a clean glassmorphism info card explaining its name, structure, and real-world function for new learners.
+
+4. Universal Reusability & Output:
+   - Make the UI clean, modern, and responsive with a title header identifying the subject, a toggle for "Show/Hide Labels", an "Auto-Tour / Free Orbit" switch, and a "Reset View" button.
+   - Output the entire solution as a single downloadable `index.html` file with zero external local dependencies so it works immediately when opened in a browser or hosted online.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
